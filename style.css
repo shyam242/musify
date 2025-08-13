@@ -1,0 +1,488 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(16, 1, 1);
+    color: white;
+}
+
+.flex {
+    display: flex;
+}
+
+.left u {
+    font-size: 32px;
+}
+
+.left {
+    width: 25vw;
+    padding: 11px;
+}
+
+.right {
+    width: 75vw;
+    scrollbar-width: thin;
+    /* For Firefox */
+    scrollbar-color: #ff6b6b transparent;
+}
+
+.home ul li {
+    width: 5px;
+    gap: 5px;
+    list-style: none;
+    display: flex;
+    color: white;
+}
+
+.right::-webkit-scrollbar {
+    width: 12px;
+    /* Width of the scrollbar */
+}
+
+.right::-webkit-scrollbar-track {
+    background: #1f1f1f;
+    /* Slightly lighter background for contrast */
+    border-radius: 10px;
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.6);
+    /* Subtle shadow */
+}
+
+.right::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #ff6b6b, #ffd56b);
+    /* Vibrant gradient */
+    border-radius: 10px;
+    /* Rounded corners */
+    border: 3px solid #1f1f1f;
+    /* Blend thumb with track */
+    animation: pulse 2s infinite;
+    /* Subtle pulsating effect */
+}
+
+/* Glowing effect and ripple animation on hover */
+.right::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #ffd56b, #6bffb1);
+    box-shadow: 0 0 15px #ffd56b, 0 0 25px #6bffb1;
+    /* Intense glow */
+    animation: ripple 0.8s ease-in-out infinite;
+    /* Ripple effect */
+}
+
+/* Keyframe for the pulsing effect */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 6px #ff6b6b;
+    }
+
+    50% {
+        box-shadow: 0 0 12px #ffd56b;
+    }
+
+    100% {
+        box-shadow: 0 0 6px #ff6b6b;
+    }
+}
+
+/* Keyframe for the ripple effect */
+@keyframes ripple {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 15px #ffd56b, 0 0 25px #6bffb1;
+    }
+
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 25px #ffd56b, 0 0 35px #6bffb1;
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 15px #ffd56b, 0 0 25px #6bffb1;
+    }
+}
+
+.invert {
+    filter: invert(1);
+    /*for inverting the  color of svg as well as text */
+}
+
+.bg-black {
+    background-color: black;
+    color: white;
+}
+
+.bg-grey {
+    background-color: #121212;
+}
+
+.rounded {
+    border-radius: 5px;
+}
+
+.m-1 {
+    margin: 15px;
+}
+
+.text {
+    color: white;
+}
+
+.bold {
+    color: black;
+    background-color: black;
+    height: 5px;
+    /* used to control the thickness of hr tag*/
+    border: none;
+
+}
+
+.library {
+    min-height: 80vh;
+
+}
+
+.heading {
+    gap: 5px;
+    display: flex;
+    padding-left: 2px;
+    padding-top: 3px;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    list-style: none;
+}
+
+.heading img {
+    /* here heading is used as a flexbox*/
+    width: 32px;
+
+}
+
+.footer {
+    display: flex;
+    gap: 13px;
+    color: grey;
+    font-size: 10px;
+}
+
+.footer a {
+    color: grey;
+    text-decoration: none;
+    /*used to remove underline from hyperlink a tag */
+}
+
+/* left section finishes here */
+.right {
+    position: relative;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.hamburger {
+    display: none;
+}
+
+.border {
+    border: 2px;
+    margin: 3px;
+}
+
+.header>* {
+    padding: 20px;
+}
+
+.playlist {
+    padding: 15px;
+}
+
+.cardcontainer {
+    width: 80vw;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow-y: scroll;
+}
+
+::-webkit-scrollbar {
+    width: 15px;
+    /* Width of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+    /* Dark track background */
+    border-radius: 10px;
+    /* Rounded corners */
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.7);
+    /* Subtle shadow inside track */
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, rgb(0, 200, 250), #2657ea);
+    /* Vibrant gradient */
+    border-radius: 10px;
+    /* Rounded corners */
+    border: 3px solid #1a1a1a;
+    /* Blends thumb with track */
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+    /* Smooth transitions */
+}
+
+/* Glow effect on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #d8145f, #ffd56b);
+    /* Brighter gradient on hover */
+    box-shadow: 0 0 10px #d8145f, 0 0 20px #ffd56b;
+    /* Glowing effect */
+}
+
+.playlist .card {
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #252525;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+
+}
+
+.card>* {
+    padding-top: 5px;
+}
+
+.play {
+    position: absolute;
+    top: 168px;
+    right: 11px;
+    cursor: pointer;
+
+}
+
+.gap {
+    gap: 75px;
+}
+
+.hover-effect {
+    position: relative;
+    width: 42px;
+    height: 42px;
+}
+
+.hover-effect .circle-bg {
+    fill: rgb(0, 200, 250);
+    transition: all 0.3s ease;
+}
+
+.hover-effect .play-button {
+    position: absolute;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.hover-effect:hover .play-button {
+    transform: translateY(0%);
+}
+
+.signupbtn {
+    background-color: black;
+    color: rgb(121, 121, 121);
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 11px;
+}
+
+.signupbtn:hover {
+    font-size: 0.9rem;
+    color: white;
+}
+
+.loginbtn {
+    background-color: white;
+    border-radius: 21px;
+    color: black;
+    padding: 10px;
+    width: 79px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.loginbtn:hover {
+    font-weight: bold;
+    font-size: 17px;
+
+}
+
+.loginbtn a {
+    color: white;
+    text-decoration: none;
+}
+.close{
+    display: none;
+}
+
+.playback {
+    position: fixed;
+    bottom: 10px;
+    height: 42px;
+    background-color: rgb(32, 222, 168);
+    width: 70vw;
+    padding: 11px;
+    ;
+    border-radius: 32px;
+}
+
+.seekbar {
+    background-color: white;
+    position: absolute;
+    height: 4px;
+    width: 96%;
+    position: absolute;
+    bottom: 0;
+    margin: 11px;
+    cursor: pointer;
+}
+
+.circle {
+    background-color: rgb(0, 200, 250);
+    width: 12px;
+    height: 12px;
+    border-radius: 15px;
+    background-color: white;
+    position: relative;
+    bottom: 5px;
+    left: 0%;
+    transition: 0.3s none;
+}
+
+.songbuttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.songlists {
+    padding: 0 5px;
+    height: 399px;
+    overflow: auto;
+}
+
+.songlists ul {
+    list-style: none;
+}
+
+.songlists ul li {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    margin-bottom: 22px;
+    padding: 11px 0;
+    cursor: pointer;
+    border: 1px solid rgb(82, 79, 79);
+    border-radius: 5px;
+}
+
+.music {
+    background-color: rgb(0, 200, 250);
+    border-radius: 40px;
+    position: relative;
+    height: 35px;
+    width: 35px;
+}
+
+.size {
+    height: 35px;
+    width: 35px;
+}
+
+.songbuttons img {
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    font-weight: bold;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+}
+
+.black {
+    color: black;
+    font-weight: bold;
+}
+.visible{
+    cursor: pointer;
+}
+.chatbot{
+    position: relative;
+    size: 11px;
+    background-color: #d8145f;
+}
+.volume{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 1px;
+}
+.range input{
+    cursor: pointer;
+}
+
+@media (max-width:1200px) {
+    .left {
+        background-color: black;
+        position: absolute;
+        left: -100%;
+        transition: all 0.3s;
+        z-index: 1;
+        width: 233px;
+    }
+
+    .right {
+        width: 100vw;
+    }
+
+    .playback {
+        width: 75vw;
+
+    }
+
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    /* to hide the nav bar button */
+    .visible {
+        display: none;
+    }
+
+    .close {
+        display: block;
+        position: absolute;
+        top: 15px;
+        left: 21vw;
+        cursor: pointer;
+
+    }
+}

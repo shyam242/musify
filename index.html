@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="favicons" href="spotify-logo-24.png">
+ </head>
+
+<body>
+
+    <div class="container flex bg-black">
+        <div class="left rounded">
+            <div class="home bg-grey rounded">
+                <img class="invert" src="spotify-logo-24.png" align="left" valign="top" hspace="20050" vspace="2005">
+                <u style="color: rgb(0, 200, 250);" <p style="color: rgb(0, 200, 250);">Musify</p></u>
+                <ul>
+                    <li><img class="invert" src="home-solid-24.png" alt="home"><a href="index.html">Home</a></li>
+                    <li><img class="invert" src="search-alt-regular-24.png" alt="home">Search</li>
+                </ul>
+                <hr class="bold">
+            </div>
+            <img class=" close" src="close.svg" alt="">
+            <div class="library bg-grey rounded text">
+                <ul>
+                    <div class="heading ">
+                        <li><img class="invert" src="library-regular-24.png" alt="library">Your library</li>
+                </ul>
+                <div class="songlists">
+                    <ul>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer bg-grey">
+                <a href="https://www.spotify.com/in-en/legal/">
+                    <span>Legal</span>
+                </a>
+                <a href="https://www.spotify.com/in-en/safetyandprivacy/">
+                    <span>Safety &amp; Privacy Center</span>
+                </a>
+                <a href="https://www.spotify.com/in-en/legal/privacy-policy/">
+                    <span>Privacy Policy</span>
+                </a>
+                <a href="https://www.spotify.com/in-en/legal/cookies-policy/">
+                    <span>Cookies</span>
+                </a>
+                <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">
+                    <span>About Ads</span>
+                </a>
+                <a href="https://www.spotify.com/in-en/accessibility/">
+                    <span>Accessibility</span>
+                </a>
+            </div>
+        </div>
+        <div class="right rounded">
+            <div class="header">
+                <div class="nav invert width">
+                    <div>
+                        <img class="hamburger" width="50" src="menu-01-stroke-rounded.svg" alt="">
+                    </div>
+                    <div class="visible">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="larrow" width="24" height="24" viewBox="0 0 24 24"
+                            style="fill: rgba(0, 0, 0, 1);transform: msFilter">
+                            <path
+                                d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm2.707 14.293-1.414 1.414L7.586 12l5.707-5.707 1.414 1.414L10.414 12l4.293 4.293z">
+                            </path>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="rarrow" width="24" height="24" viewBox="0 0 24 24"
+                            style="fill: rgba(0, 0, 0, 1);transform:msFilter">
+                            <path
+                                d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm-1.293 15.707-1.414-1.414L13.586 12 9.293 7.707l1.414-1.414L16.414 12l-5.707 5.707z">
+                            </path>
+                        </svg>`
+                    </div>
+                </div>
+
+                <div class="button rounded">
+                    <a href="https://shyam242.github.io/signup1/"><button class="signupbtn">Sign up</button></a>
+                    <a href="https://shyam242.github.io/login/"><button class="loginbtn">Log in</button></a>
+                </div>
+            </div>
+            <hr class="bold">
+            <div class="playlist bg-grey">
+                <h1>Musify playlist</h1>
+                <div class="cardcontainer ">
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02b0f9ceb59927ab76fe6269be" alt="card">
+                        <!-- id and class can me a numberical character -->
+                        <div class="play" id="1">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>Hamari Adhuri Kahaani</span>
+                        <p>Jeet Gannguli,Mithoon</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02aad3f4b601ae8763b3fc4e88" alt="card">
+                        <div class="play" id="two">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>GLORY</span>
+                        <p>Yo Yo Honey Singh</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d00001e025f3ede47954a93aa03efe5f9" alt="card">
+                        <div class="play" id="three">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>ANIMAL</span>
+                        <p>Manan Bhardwaj,Vishal Mishra</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d00001e026404721c1943d5069f0805f3" alt="card">
+                        <div class="play" id="four">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>Aashiqui 2</span>
+                        <p>Mithoon,Ankit Tiwari</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d00001e0252fe6875028c892308ffc2f7" alt="card">
+                        <div class="play" id="five">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>Tum Se Hi</span>
+                        <p>Pritam,Irshad kamil</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d0000b273ab827cdec4b3fc1b02bfdb1e" alt="card">
+                        <!-- id and class can me a numberical character -->
+                        <div class="play" id="six">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>Shershah</span>
+                        <p>Tanishk Bagchi</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d0000b273dd5eaafc5f4075139d7f34b4" alt="card">
+                        <!-- id and class can me a numberical character -->
+                        <div class="play" id="seven">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>Khoobsurat</span>
+                        <p>Sachin-Jigar</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d0000b273c7b32b2ebd1ed948c9e7e5c5" alt="card">
+                        <!-- id and class can me a numberical character -->
+                        <div class="play" id="eight">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>Apna Bana Le</span>
+                        <p>Sachin-Jigar</p>
+                    </div>
+                    <div class="card border">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02c65eb44f9039e006247ef8f7" alt="card">
+                        <!-- id and class can me a numberical character -->
+                        <div class="play" id="nine">
+                            <svg class="hover-effect" xmlns="http://www.w3.org/2000/svg" width="42" height="42"
+                                viewBox="0 0 24 24">
+                                <!-- Circle background -->
+                                <circle class="circle-bg" cx="12" cy="12" r="10" fill="rgb(0,200,250)"></circle>
+                                <!-- Play button -->
+                                <path class="play-button" d="M9 8l8 4-8 4z" fill="black"></path>
+                            </svg>
+
+                        </div>
+                        <span>Qaafirana</span>
+                        <p>Amit Trivedi,Arijit Singh</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="playback">
+                <div class="details">
+                    <div class="songinfo black">
+                    </div>
+                    <div class="songbuttons ">
+                        <img id="previous" src="previous.svg" alt="">
+                        <img id="play" src="play.svg" alt="">
+                        <img id="next" src="next.svg" alt="">
+                        </svg>
+                    </div>
+                    <div class="songtime black"></div>
+                </div>
+                <div class="seekbar">
+                    <div class="circle"></div>
+                </div>
+                <div class="volume">
+                    <img width="25" src="volume.svg" alt="">
+                    <div class="range">
+                        <input type="range" name="volume" id="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <!--Start of Tawk.to Script-->
+    <div class="chatbot">
+<script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/6794797e825083258e0aef22/1iidvl6eo';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+    </div>
+</body>
+
+</html>
